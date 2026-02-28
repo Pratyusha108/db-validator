@@ -1,0 +1,7 @@
+sqlalchemy>=2.0
+psycopg2-binary
+mysql-connector-python
+pyyaml
+typer[all]
+rich
+jinja2
